@@ -1,7 +1,7 @@
 #pragma once
 
 #include <RTE_Components.h>
-#include CMSIS_device_header
+// #include CMSIS_device_header
 
 #include <kernel/arch/mpu.h>
 

@@ -39,7 +39,7 @@ int os_sys_platform_call(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t a
 
 
 static SYSCALL_DEFINITION struct Syscall_Entry_t nvic_syscalls[] = {
-    { SYSCALL_PLATFORM, (Syscall_Handler_t) &os_rp2xxx_platform },
+    { SYSCALL_PLATFORM, (Syscall_Handler_t) &os_sys_platform_call },
 };
 
 #pragma GCC diagnostic pop

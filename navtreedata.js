@@ -48,12 +48,12 @@ var NAVTREE =
     ] ],
     [ "Getting started", "getting_started.html", [
       [ "HOWTO: Integrating CMRX into CubeMX project", "getting_started_cubemx.html", [
-        [ "Prerequisites", "getting_started_cubemx.html#autotoc_md61", null ],
-        [ "Creating project skeleton with CubeMX", "getting_started_cubemx.html#autotoc_md64", null ],
-        [ "Basic CubeMX project settings", "getting_started_cubemx.html#autotoc_md66", null ],
-        [ "Configuring the core", "getting_started_cubemx.html#autotoc_md69", null ],
-        [ "Configuring GPIOs", "getting_started_cubemx.html#autotoc_md71", null ],
-        [ "Generating project and getting CMRX source", "getting_started_cubemx.html#autotoc_md73", null ],
+        [ "Prerequisites", "getting_started_cubemx.html#autotoc_md70", null ],
+        [ "Creating project skeleton with CubeMX", "getting_started_cubemx.html#autotoc_md71", null ],
+        [ "Basic CubeMX project settings", "getting_started_cubemx.html#autotoc_md72", null ],
+        [ "Configuring the core", "getting_started_cubemx.html#autotoc_md73", null ],
+        [ "Configuring GPIOs", "getting_started_cubemx.html#autotoc_md74", null ],
+        [ "Generating project and getting CMRX source", "getting_started_cubemx.html#autotoc_md75", null ],
         [ "Integrating CMRX into CubeMX project", "getting_started_cubemx.html#autotoc_md76", [
           [ "1. Add CMake modules provided by CMRX into CMake module path", "getting_started_cubemx.html#autotoc_md77", null ],
           [ "2. Configure CubeMX integration", "getting_started_cubemx.html#autotoc_md78", null ],

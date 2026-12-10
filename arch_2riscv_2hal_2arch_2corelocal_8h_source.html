@@ -145,7 +145,7 @@ $(document).ready(function(){initNavTree('arch_2riscv_2hal_2arch_2corelocal_8h_s
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">extern</span> <span class="keywordtype">void</span> os_core_lock(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">extern</span> <span class="keywordtype">void</span> os_core_unlock(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keyword">extern</span> <span class="keywordtype">void</span> os_smp_lock(<span class="keywordtype">void</span>);</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="keyword">extern</span> <span class="keywordtype">void</span> os_smp_unlock(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="keyword">extern</span> <span class="keywordtype">void</span> <a class="code hl_function" href="group__arch__arch.html#gad026c280d52436bedf3e3643900d735f">os_smp_unlock</a>(<span class="keywordtype">void</span>);</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#ifndef OS_NUM_CORES</span></div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#error &quot;Macro OS_NUM_CORES is not defined. Use -DOS_NUM_CORES=x to tell the CMRX kernel how many cores it manages!&quot;</span></div>
@@ -153,7 +153,8 @@ $(document).ready(function(){initNavTree('arch_2riscv_2hal_2arch_2corelocal_8h_s
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="preprocessor">#endif </span><span class="comment">/* CMRX_ARCH_SMP_SUPPORTED */</span><span class="preprocessor"></span></div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
-<div class="ttc" id="agroup__arch__arm__syscall_html_ga64a7c03c4ca89b1a8dd86496495707f5"><div class="ttname"><a href="group__arch__arm__syscall.html#ga64a7c03c4ca89b1a8dd86496495707f5">os_core_sleep</a></div><div class="ttdeci">void os_core_sleep()</div><div class="ttdef"><b>Definition</b> cortex.c:293</div></div>
+<div class="ttc" id="agroup__arch__arch_html_gad026c280d52436bedf3e3643900d735f"><div class="ttname"><a href="group__arch__arch.html#gad026c280d52436bedf3e3643900d735f">os_smp_unlock</a></div><div class="ttdeci">void os_smp_unlock()</div><div class="ttdoc">Unlock the &quot;big kernel lock&quot;.</div></div>
+<div class="ttc" id="agroup__arch__arm__syscall_html_ga64a7c03c4ca89b1a8dd86496495707f5"><div class="ttname"><a href="group__arch__arm__syscall.html#ga64a7c03c4ca89b1a8dd86496495707f5">os_core_sleep</a></div><div class="ttdeci">void os_core_sleep(void)</div><div class="ttdef"><b>Definition</b> cortex.c:293</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.9.7-->
